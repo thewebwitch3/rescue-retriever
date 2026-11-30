@@ -9,17 +9,19 @@
  * +----------------------------------------------------------------------------+
  */
 const articles = [
-	{
-		id: "shelter-to-service",
-		title: "From Shelter to Service: The Case for Canine Rescue Candidate Identification",
-		subtitle:
-			"How structured screening can help rescue organizations find promising shelter dogs",
-		category: "Research",
-		date: "November 12, 2026",
-		readTime: "5 min read",
-		excerpt: "Shelter records already contain several of the fields needed for an initial search-and-rescue candidate screen. The harder part is turning those records into a repeatable review process.",
-		tags: ["Data Analysis", "Animal Welfare", "Search & Rescue"],
-		content: `
+  {
+    id: 'shelter-to-service',
+    title:
+      'From Shelter to Service: The Case for Canine Rescue Candidate Identification',
+    subtitle:
+      'How structured screening can help rescue organizations find promising shelter dogs',
+    category: 'Research',
+    date: 'November 12, 2026',
+    readTime: '5 min read',
+    excerpt:
+      'Shelter records already contain several of the fields needed for an initial search-and-rescue candidate screen. The harder part is turning those records into a repeatable review process.',
+    tags: ['Data Analysis', 'Animal Welfare', 'Search & Rescue'],
+    content: `
 ## A promising dog is not always an obvious candidate
 
 A busy shelter can be full of dogs with very different backgrounds, personalities, and abilities. Some are waiting for a family. Others might also have characteristics worth exploring for specialized work. The challenge is that a conventional shelter record was never designed to answer a question such as, “Which dogs should a search-and-rescue trainer meet first?”
@@ -73,18 +75,20 @@ I designed Rescue Retriever around that principle. It narrows the search while l
 - [ASPCA: Position Statement on Shelter Dog Behavior Assessments](https://www.aspca.org/about-us/aspca-policy-and-position-statements/position-statement-shelter-dog-behavior-assessments)
 - [City of Austin: Historical Austin Animal Center Outcomes Data](https://data.austintexas.gov/d/9t4d-g238)
      `,
-	},
-	{
-		id: "breed-data-limitations",
-		title: "Breed Classification in Shelter Data: Sources of Error and Practical Mitigation",
-		subtitle:
-			"Why exact breed matching requires careful interpretation and human review",
-		category: "Technical",
-		date: "November 12, 2026",
-		readTime: "5 min read",
-		excerpt: "Shelter breed labels are operational records, not genetic proof. Rescue Retriever treats them as screening data and preserves exact client-specified breed matches.",
-		tags: ["Data Quality", "Normalization", "Methodology"],
-		content: `
+  },
+  {
+    id: 'breed-data-limitations',
+    title:
+      'Breed Classification in Shelter Data: Sources of Error and Practical Mitigation',
+    subtitle:
+      'Why exact breed matching requires careful interpretation and human review',
+    category: 'Technical',
+    date: 'November 12, 2026',
+    readTime: '5 min read',
+    excerpt:
+      'Shelter breed labels are operational records, not genetic proof. Rescue Retriever treats them as screening data and preserves exact client-specified breed matches.',
+    tags: ['Data Quality', 'Normalization', 'Methodology'],
+    content: `
 ## A breed field looks simple until you rely on it
 
 Open a shelter spreadsheet and the breed column can appear to offer a reassuringly clear answer. A dog is marked as a Labrador Retriever Mix, German Shepherd, or another familiar label. A filter checks the text, and suddenly the software seems to know which animals fit a training profile.
@@ -136,18 +140,20 @@ My priority in Rescue Retriever is therefore traceability. I want a reviewer to 
 - [National Disaster Search Dog Foundation: Canine Recruitment](https://searchdogfoundation.org/canine-recruitment/)
 - [ASPCA: Position Statement on Shelter Dog Behavior Assessments](https://www.aspca.org/about-us/aspca-policy-and-position-statements/position-statement-shelter-dog-behavior-assessments)
      `,
-	},
-	{
-		id: "geographic-patterns",
-		title: "Geographic Patterns in Shelter Intake and Rescue Candidate Distribution",
-		subtitle:
-			"Using location fields to add geographic context to rescue-candidate review",
-		category: "Analysis",
-		date: "November 12, 2026",
-		readTime: "5 min read",
-		excerpt: "Latitude, longitude, and shelter-area location fields give reviewers another way to understand the records after rescue criteria are applied, without claiming patterns the dataset has not been formally tested to prove.",
-		tags: ["Geography", "Data Visualization", "Analysis"],
-		content: `
+  },
+  {
+    id: 'geographic-patterns',
+    title:
+      'Geographic Patterns in Shelter Intake and Rescue Candidate Distribution',
+    subtitle:
+      'Using location fields to add geographic context to rescue-candidate review',
+    category: 'Analysis',
+    date: 'November 12, 2026',
+    readTime: '5 min read',
+    excerpt:
+      'Latitude, longitude, and shelter-area location fields give reviewers another way to understand the records after rescue criteria are applied, without claiming patterns the dataset has not been formally tested to prove.',
+    tags: ['Geography', 'Data Visualization', 'Analysis'],
+    content: `
 ## Maps tell a story, but first we have to know whose story it is
 
 A map can make a dataset feel immediately understandable. Rows of coordinates become points on familiar streets, and a reader starts seeing clusters, distances, and patterns. That visual clarity is useful, but it can also encourage conclusions that the source data does not support.
@@ -203,18 +209,19 @@ Good data storytelling sometimes means declining to tell a more dramatic story t
 - [City of Austin: Animal Center Public Dashboard](https://www.austintexas.gov/animal-services/austin-animal-center-dashboard)
 - [Data.gov: Animal Center Outcomes Data Catalog](https://catalog.data.gov/dataset/austin-animal-center-outcomes)
      `,
-	},
-	{
-		id: "development-process",
-		title: "Building Rescue Retriever: Technical Decisions and Tradeoffs",
-		subtitle:
-			"How the client workflow was preserved in a browser-friendly public implementation",
-		category: "Technical",
-		date: "November 12, 2026",
-		readTime: "6 min read",
-		excerpt: "The original client brief called for a database-backed dashboard. The public Rescue Retriever implementation keeps the filtering and visualization workflow reviewable without exposing private database credentials.",
-		tags: ["Development", "Architecture", "Lessons Learned"],
-		content: `
+  },
+  {
+    id: 'development-process',
+    title: 'Building Rescue Retriever: Technical Decisions and Tradeoffs',
+    subtitle:
+      'How the client workflow was preserved in a browser-friendly public implementation',
+    category: 'Technical',
+    date: 'November 12, 2026',
+    readTime: '6 min read',
+    excerpt:
+      'The original client brief called for a database-backed dashboard. The public Rescue Retriever implementation keeps the filtering and visualization workflow reviewable without exposing private database credentials.',
+    tags: ['Development', 'Architecture', 'Lessons Learned'],
+    content: `
 ## The challenge was not simply displaying a table
 
 Rescue Retriever began with a familiar software-development problem: take a working set of requirements, turn it into something people can actually use, and make the output trustworthy enough that someone understands what it means. The source material involved Austin-area shelter records and three client-specified rescue-training profiles. The intended user needed to explore those records without memorizing query syntax or manually checking each dog against a long list of conditions.
@@ -280,6 +287,6 @@ Rescue Retriever demonstrates how I approach software development when data has 
 - [Gunter, Barber & Wynne (2018): Shelter Dog Breed Identification Study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6107223/)
 - [City of Austin: Historical Animal Center Outcomes Dataset](https://data.austintexas.gov/d/9t4d-g238)
      `,
-	},
+  },
 ];
 export { articles, articles as A };

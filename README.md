@@ -57,6 +57,7 @@ Last Updated: November 2026
 ---
 
 <a id="project-overview"></a>
+
 <details open>
 <summary><h2>Project Overview 🔎</h2></summary>
 
@@ -69,6 +70,7 @@ The updated demonstration brings together dog-only screening, candidate profiles
 </details>
 
 <a id="purpose"></a>
+
 <details open>
 <summary><h3>Purpose 🎯</h3></summary>
 
@@ -77,6 +79,7 @@ I wanted to make a large shelter dataset easier to navigate when looking for dog
 </details>
 
 <a id="design-style-and-inspiration"></a>
+
 <details open>
 <summary><h3>Design Style and Inspiration 🎨</h3></summary>
 
@@ -87,30 +90,32 @@ The updated site uses a shared navigation and footer, page-specific layouts, and
 </details>
 
 <a id="main-color-palette"></a>
+
 <details open>
 <summary><h3>Main Color Palette 🌈</h3></summary>
 
 I checked these colors against the distributed stylesheet rules in `Current-Updated/web-demo/assets/main.css`, the shared styles in `styles/shared.css`, and page-level styling. The table describes specific uses in the current interface, rather than assigning arbitrary labels to the hex values.
 
-| Hex | Color Name | Where I Use It |
-| --- | --- | --- |
-| `#F47920` | Rescue Orange | Main call-to-action buttons, the dashboard's export action, article accents, active highlights, and orange portions of gradients. |
-| `#1A2F5E` | Rescue Navy | Main headings and text emphasis, dark section headers, statistic and navigation treatments, and branded page backgrounds. |
-| `#0D1B38` | Deep Navy | Darkest hero-background gradients, deep navigation surfaces, and contrast-heavy branded areas. |
-| `#2BBCD4` | Rescue Teal | Data/analytics accents, selected visual details, gradient highlights, and supporting interactive emphasis. |
-| `#F6F8FB` | Light Background | Main light application background, table-header backgrounds, and contrasting surfaces around white content cards. |
-| `#EEF2F8` | Muted Surface | Secondary panels, card dividers, subtle separators, and subdued backgrounds in the data interface. |
-| `#F8A058` | Light Orange | Softer orange highlights and gradient transitions paired with the primary orange. |
-| `#253D7A` | Medium Navy | Midpoint of the Case Study hero gradient and supporting darker hover/background treatments. |
-| `#60D4E8` | Light Teal | Brighter teal ends of gradients and lighter decorative highlights. |
-| `#D8E0EE` | Border Gray-Blue | Outlines on cards, the results table, search controls, and other structural borders. |
-| `#4A5B7A` | Muted Text | Explanatory text, secondary labels, field descriptions, and supporting content on light backgrounds. |
+| Hex       | Color Name       | Where I Use It                                                                                                                    |
+| --------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `#F47920` | Rescue Orange    | Main call-to-action buttons, the dashboard's export action, article accents, active highlights, and orange portions of gradients. |
+| `#1A2F5E` | Rescue Navy      | Main headings and text emphasis, dark section headers, statistic and navigation treatments, and branded page backgrounds.         |
+| `#0D1B38` | Deep Navy        | Darkest hero-background gradients, deep navigation surfaces, and contrast-heavy branded areas.                                    |
+| `#2BBCD4` | Rescue Teal      | Data/analytics accents, selected visual details, gradient highlights, and supporting interactive emphasis.                        |
+| `#F6F8FB` | Light Background | Main light application background, table-header backgrounds, and contrasting surfaces around white content cards.                 |
+| `#EEF2F8` | Muted Surface    | Secondary panels, card dividers, subtle separators, and subdued backgrounds in the data interface.                                |
+| `#F8A058` | Light Orange     | Softer orange highlights and gradient transitions paired with the primary orange.                                                 |
+| `#253D7A` | Medium Navy      | Midpoint of the Case Study hero gradient and supporting darker hover/background treatments.                                       |
+| `#60D4E8` | Light Teal       | Brighter teal ends of gradients and lighter decorative highlights.                                                                |
+| `#D8E0EE` | Border Gray-Blue | Outlines on cards, the results table, search controls, and other structural borders.                                              |
+| `#4A5B7A` | Muted Text       | Explanatory text, secondary labels, field descriptions, and supporting content on light backgrounds.                              |
 
 The rescue profiles additionally use `#DF5A1A` for Water Rescue, `#087F8C` for Mountain/Wilderness Rescue, and `#6D3DB8` for Disaster/Tracking identification and program-specific controls.
 
 </details>
 
 <a id="preview-screenshots"></a>
+
 <details open>
 <summary><h3>Preview Screenshots 🖼️</h3></summary>
 
@@ -121,6 +126,7 @@ I have not included a screenshot gallery in this repository version, so there ar
 ---
 
 <a id="key-features"></a>
+
 <details open>
 <summary><h2>Key Features ✨</h2></summary>
 
@@ -140,22 +146,23 @@ I have not included a screenshot gallery in this repository version, so there ar
 ---
 
 <a id="tech-stack"></a>
+
 <details open>
 <summary><h2>Tech Stack 🛠️</h2></summary>
 
 The repository contains **two distinct implementations**. These are the technologies actually represented in the delivered files:
 
-| Technology | How It Is Used in Rescue Retriever |
-| --- | --- |
-| HTML, JavaScript modules, and CSS | Provide direct-access site pages, browser entry points, shared and page-specific styling, and interactive application logic in `Current-Updated/web-demo/`. |
-| React and React DOM | Render the interactive navigation, dashboard, candidate detail views, analytics, reports, articles, and shared interface components. |
-| React Router | Connect the React views and candidate/article routes; the site also supplies direct HTML entry pages suitable for static hosting. |
-| Tailwind-generated CSS and custom styles | Supply the existing utility classes and visual design in `assets/main.css`, with maintainable project-specific rules in `styles/`. |
-| Recharts and chart helpers | Support the rendered analytics and category/breed visualizations in the browser demonstration. |
-| Radix UI/shadcn-style components, Lucide, and Sonner | Supply accessible UI primitives, icon rendering, and notification-related components included in the recovered browser distribution. |
-| Browser `localStorage` and `sessionStorage` | Keep shortlist IDs across local visits and retain dashboard filters, search, sorting, and page preferences within a browser session. |
-| Python, Jupyter/Dash, PyMongo, pandas, Plotly, and Dash-Leaflet | Support the **original** notebook/dashboard, MongoDB CRUD module, data handling, charts, and map integration in `Original/`. |
-| GitHub Actions and GitHub Pages | Validate the project and publish the nested static site without publishing or executing the original Python/MongoDB application. |
+| Technology                                                      | How It Is Used in Rescue Retriever                                                                                                                          |
+| --------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| HTML, JavaScript modules, and CSS                               | Provide direct-access site pages, browser entry points, shared and page-specific styling, and interactive application logic in `Current-Updated/web-demo/`. |
+| React and React DOM                                             | Render the interactive navigation, dashboard, candidate detail views, analytics, reports, articles, and shared interface components.                        |
+| React Router                                                    | Connect the React views and candidate/article routes; the site also supplies direct HTML entry pages suitable for static hosting.                           |
+| Tailwind-generated CSS and custom styles                        | Supply the existing utility classes and visual design in `assets/main.css`, with maintainable project-specific rules in `styles/`.                          |
+| Recharts and chart helpers                                      | Support the rendered analytics and category/breed visualizations in the browser demonstration.                                                              |
+| Radix UI/shadcn-style components, Lucide, and Sonner            | Supply accessible UI primitives, icon rendering, and notification-related components included in the recovered browser distribution.                        |
+| Browser `localStorage` and `sessionStorage`                     | Keep shortlist IDs across local visits and retain dashboard filters, search, sorting, and page preferences within a browser session.                        |
+| Python, Jupyter/Dash, PyMongo, pandas, Plotly, and Dash-Leaflet | Support the **original** notebook/dashboard, MongoDB CRUD module, data handling, charts, and map integration in `Original/`.                                |
+| GitHub Actions and GitHub Pages                                 | Validate the project and publish the nested static site without publishing or executing the original Python/MongoDB application.                            |
 
 The distributed website includes recovered/compiled runtime files, not a complete editable TypeScript/Vite source-and-build setup. I therefore do **not** present this repository as a runnable TypeScript/Vite development project or require npm/Vite commands to view the static site. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for dependency provenance and licenses.
 
@@ -164,6 +171,7 @@ The distributed website includes recovered/compiled runtime files, not a complet
 ---
 
 <a id="live-demo"></a>
+
 <details open>
 <summary><h2>Live Demo 🚀</h2></summary>
 
@@ -174,6 +182,7 @@ My public demonstration is available at [https://apursley2012.github.io/rescue-r
 ---
 
 <a id="installation"></a>
+
 <details open>
 <summary><h2>Installation 📦</h2></summary>
 
@@ -182,6 +191,7 @@ The public demonstration is static and requires no database credentials, API key
 </details>
 
 <a id="local-use"></a>
+
 <details open>
 <summary><h3>Local Use 💻</h3></summary>
 
@@ -207,6 +217,7 @@ python3 -m unittest discover -s tests -p 'test_*.py' -v
 </details>
 
 <a id="github-pages-deployment"></a>
+
 <details open>
 <summary><h3>GitHub Pages Deployment 🌐</h3></summary>
 
@@ -221,6 +232,7 @@ The static website uses repository-subpath-safe relative resources and direct pa
 ---
 
 <a id="usage"></a>
+
 <details open>
 <summary><h2>Usage 🧭</h2></summary>
 
@@ -239,6 +251,7 @@ No account or server-side data editing is available in this GitHub Pages version
 ---
 
 <a id="project-structure"></a>
+
 <details open>
 <summary><h2>Project Structure 🗂️</h2></summary>
 
@@ -247,73 +260,76 @@ The repository separates the original coursework from the later static portfolio
 </details>
 
 <a id="pages-included"></a>
+
 <details open>
 <summary><h3>Pages Included 📄</h3></summary>
 
 All paths in this table are relative to `Current-Updated/web-demo/`.
 
-| Page / File | What This Page Actually Does |
-| --- | --- |
-| `index.html` | Loads the root React application, its site-wide styles, metadata, and hash-route entry point. |
-| `pages/home.html` | Introduces the rescue-candidate screening idea, highlights dataset statistics and program categories, and directs visitors into the workflow. |
-| `pages/dashboard.html` | Opens the interactive dog-results dashboard with profile filters, search, sortable/paginated rows, shortlist controls, CSV export, and a map for one selected record. |
-| `pages/candidate-detail.html` | Loads the selected dog via its `id` query parameter and presents recorded details and rescue-profile qualification information. |
-| `pages/analytics.html` | Displays dog-only counts, rescue-program totals, breed distributions, age groups, and sex breakdowns; program/search controls update selected comparisons. |
-| `pages/rescue-profiles.html` | Explains Water Rescue, Mountain/Wilderness Rescue, and Disaster/Tracking criteria, including breed lists, required recorded sex, age ranges, and profile context. |
-| `pages/reports.html` | Presents downloadable CSV reports for the complete animal dataset and each of the three rescue-program candidate groups. |
-| `pages/case-study.html` | Presents my six project sections: Background, Research, Development Process, Challenges, Results, and Future Improvements. |
-| `pages/articles.html` | Displays article summaries and links to the four separate research/technical writing pages. |
-| `pages/shelter-to-service.html` | Publishes my researched article about turning shelter records into a responsible initial rescue-candidate screening workflow. |
-| `pages/breed-data-limitations.html` | Discusses uncertainty in shelter breed labels, strict breed matching, data quality, and the limits of visual identification. |
-| `pages/geographic-patterns.html` | Examines what geographic and shelter-location information can and cannot establish about rescue screening. |
-| `pages/development-process.html` | Explains the application's implementation choices, reusable criteria, interface structure, and data-driven development process. |
-| `pages/article-detail.html` | Retains the shared article-detail entry for older query-parameter links; individual published articles have their own HTML files above. |
-| `pages/documentation.html` | Provides the expandable technical reference, data dictionary, rescue criteria, usage guide, and links to major tools. |
-| `pages/privacy.html` | Explains local browser storage, historical data use, external font/map resource requests, and hosting-related privacy considerations. |
-| `pages/terms.html` | States the educational-demo scope, restrictions/limitations, and relationship to the repository's proprietary and third-party licensing terms. |
-| `404.html` | Displays a branded not-found page with accessible links back to Home, Dashboard, Privacy, and Terms. |
+| Page / File                         | What This Page Actually Does                                                                                                                                          |
+| ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `index.html`                        | Loads the root React application, its site-wide styles, metadata, and hash-route entry point.                                                                         |
+| `pages/home.html`                   | Introduces the rescue-candidate screening idea, highlights dataset statistics and program categories, and directs visitors into the workflow.                         |
+| `pages/dashboard.html`              | Opens the interactive dog-results dashboard with profile filters, search, sortable/paginated rows, shortlist controls, CSV export, and a map for one selected record. |
+| `pages/candidate-detail.html`       | Loads the selected dog via its `id` query parameter and presents recorded details and rescue-profile qualification information.                                       |
+| `pages/analytics.html`              | Displays dog-only counts, rescue-program totals, breed distributions, age groups, and sex breakdowns; program/search controls update selected comparisons.            |
+| `pages/rescue-profiles.html`        | Explains Water Rescue, Mountain/Wilderness Rescue, and Disaster/Tracking criteria, including breed lists, required recorded sex, age ranges, and profile context.     |
+| `pages/reports.html`                | Presents downloadable CSV reports for the complete animal dataset and each of the three rescue-program candidate groups.                                              |
+| `pages/case-study.html`             | Presents my six project sections: Background, Research, Development Process, Challenges, Results, and Future Improvements.                                            |
+| `pages/articles.html`               | Displays article summaries and links to the four separate research/technical writing pages.                                                                           |
+| `pages/shelter-to-service.html`     | Publishes my researched article about turning shelter records into a responsible initial rescue-candidate screening workflow.                                         |
+| `pages/breed-data-limitations.html` | Discusses uncertainty in shelter breed labels, strict breed matching, data quality, and the limits of visual identification.                                          |
+| `pages/geographic-patterns.html`    | Examines what geographic and shelter-location information can and cannot establish about rescue screening.                                                            |
+| `pages/development-process.html`    | Explains the application's implementation choices, reusable criteria, interface structure, and data-driven development process.                                       |
+| `pages/article-detail.html`         | Retains the shared article-detail entry for older query-parameter links; individual published articles have their own HTML files above.                               |
+| `pages/documentation.html`          | Provides the expandable technical reference, data dictionary, rescue criteria, usage guide, and links to major tools.                                                 |
+| `pages/privacy.html`                | Explains local browser storage, historical data use, external font/map resource requests, and hosting-related privacy considerations.                                 |
+| `pages/terms.html`                  | States the educational-demo scope, restrictions/limitations, and relationship to the repository's proprietary and third-party licensing terms.                        |
+| `404.html`                          | Displays a branded not-found page with accessible links back to Home, Dashboard, Privacy, and Terms.                                                                  |
 
 The site also contains corresponding `pages/*.js` view modules for interactive routes, plus `runtime/page-entry.js` to connect direct HTML documents to the correct React view.
 
 </details>
 
 <a id="core-files-and-architecture"></a>
+
 <details open>
 <summary><h3>Core Files and Architecture 🧩</h3></summary>
 
 The table identifies **where a feature is implemented or maintained**, rather than describing every JavaScript file as a generic project script. Paths beginning with `Current-Updated/web-demo/` are shortened to `web-demo/` here for readability.
 
-| File / Folder | Actual Role in the Project |
-| --- | --- |
-| `web-demo/data/animals.js` | Bundles the historical shelter records into the browser demo so the site can filter and analyze them without calling MongoDB. |
-| `web-demo/data/rescueProfiles.js` | Defines the three program identities, strict breed lists, recorded-sex requirements, age bounds, descriptions, and display colors used throughout the site. |
-| `web-demo/lib/filterUtils.js` | Applies the consistent search and screening rules and supplies shared filtering, sorting, scoring, candidate counting, shortlist, and CSV-export helpers. |
-| `web-demo/data/caseStudy.js` | Holds the editable first-person text for the six Case Study sections that the interactive page renders. |
-| `web-demo/data/articles.js` | Holds the four articles' titles, categories, dates, summaries, and structured text for the React article index/detail routes. The standalone article HTML documents also carry their own readable page content. |
-| `web-demo/pages/dashboard.js` | Owns dashboard state: filters, query text, column order, current page, browser-stored shortlist, export actions, and selected map record. |
-| `web-demo/components/dashboard/DogResultsTable.js` | Renders the results table, sortable column headings, dog rows, pagination controls, View links, map-selection buttons, and shortlist toggles. |
-| `web-demo/components/visualizations/RescueCandidateCoordinates.js` | Builds the map tiles, selected-record pin/label, zoom controls, and unavailable-coordinate handling for the selected dog. |
-| `web-demo/components/visualizations/DogAnalyticsCharts.js` and `CategoryBreakdown.js` | Render the data-summary charts and categorical comparisons used by analytics views. |
-| `web-demo/pages/analytics.js` and `analyticsMetrics.js` | Assemble the Analytics view and calculate age/sex/breed-group summaries used in its comparisons. |
-| `web-demo/pages/reports.js` | Creates the complete-dataset and program-specific export actions, filenames, record counts, and download feedback. |
-| `web-demo/components/layout/Navigation.js` and `Footer.js` | Supply shared branded site navigation and footer links so routes use the same site-level controls. |
-| `web-demo/lib/pageLinks.js` | Builds links to actual HTML pages and article/candidate detail entries without assuming the site is hosted at a domain root. |
-| `web-demo/runtime/router.js` and `page-entry.js` | Connect hash routes and direct HTML entry URLs to React pages; set route-specific metadata and map query parameters to views. |
-| `web-demo/assets/runtime-core.js` and related `assets/*.js` | Supply the recovered browser-ready React/library runtime and compatibility exports. These are not an independently reconstructed, editable TypeScript source project. |
-| `web-demo/assets/main.css` | Contains the distributed/generated base and utility styling used by the site, including font requests and much of the existing visual framework. |
-| `web-demo/styles/shared.css` and `styles/pages/*.css` | Contain project-level design tokens, shared fallback/accessibility styles, and targeted page layouts, including dashboard, articles, legal pages, and the 404 page. |
-| `web-demo/assets/logo.png`, icons, and `manifest.webmanifest` | Provide the website's branding, browser/favicon assets, and installable-app metadata. |
-| `Original/animal_shelter.py` | Implements the original MongoDB create/read/update/delete (CRUD) interface; not run by the static website. |
-| `Original/ProjectTwoDashboard.ipynb` | Preserves the original Dash/Jupyter dashboard and related notebook work. |
-| `Original/aac_shelter_outcomes.csv` | Preserves the supplied historical source data alongside the Python coursework. |
-| `Original/requirements.txt` and `.env.example` | Document the original Python dependencies and required MongoDB configuration names without exposing real secrets. |
-| `.github/workflows/deploy-pages.yml` | Runs source/static-site verification and the tests, publishes only the browser demo, and checks selected live GitHub Pages resources. |
-| `tests/` | Holds JavaScript and Python regression checks for screening, maps, CSV/data contracts, original CRUD behavior, and static resource integrity. |
-| `LICENSE` and `THIRD_PARTY_NOTICES.md` | Separate the terms for my original project contributions from third-party copyright/license notices, fonts, libraries, data, and inherited materials. |
+| File / Folder                                                                         | Actual Role in the Project                                                                                                                                                                                      |
+| ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `web-demo/data/animals.js`                                                            | Bundles the historical shelter records into the browser demo so the site can filter and analyze them without calling MongoDB.                                                                                   |
+| `web-demo/data/rescueProfiles.js`                                                     | Defines the three program identities, strict breed lists, recorded-sex requirements, age bounds, descriptions, and display colors used throughout the site.                                                     |
+| `web-demo/lib/filterUtils.js`                                                         | Applies the consistent search and screening rules and supplies shared filtering, sorting, scoring, candidate counting, shortlist, and CSV-export helpers.                                                       |
+| `web-demo/data/caseStudy.js`                                                          | Holds the editable first-person text for the six Case Study sections that the interactive page renders.                                                                                                         |
+| `web-demo/data/articles.js`                                                           | Holds the four articles' titles, categories, dates, summaries, and structured text for the React article index/detail routes. The standalone article HTML documents also carry their own readable page content. |
+| `web-demo/pages/dashboard.js`                                                         | Owns dashboard state: filters, query text, column order, current page, browser-stored shortlist, export actions, and selected map record.                                                                       |
+| `web-demo/components/dashboard/DogResultsTable.js`                                    | Renders the results table, sortable column headings, dog rows, pagination controls, View links, map-selection buttons, and shortlist toggles.                                                                   |
+| `web-demo/components/visualizations/RescueCandidateCoordinates.js`                    | Builds the map tiles, selected-record pin/label, zoom controls, and unavailable-coordinate handling for the selected dog.                                                                                       |
+| `web-demo/components/visualizations/DogAnalyticsCharts.js` and `CategoryBreakdown.js` | Render the data-summary charts and categorical comparisons used by analytics views.                                                                                                                             |
+| `web-demo/pages/analytics.js` and `analyticsMetrics.js`                               | Assemble the Analytics view and calculate age/sex/breed-group summaries used in its comparisons.                                                                                                                |
+| `web-demo/pages/reports.js`                                                           | Creates the complete-dataset and program-specific export actions, filenames, record counts, and download feedback.                                                                                              |
+| `web-demo/components/layout/Navigation.js` and `Footer.js`                            | Supply shared branded site navigation and footer links so routes use the same site-level controls.                                                                                                              |
+| `web-demo/lib/pageLinks.js`                                                           | Builds links to actual HTML pages and article/candidate detail entries without assuming the site is hosted at a domain root.                                                                                    |
+| `web-demo/runtime/router.js` and `page-entry.js`                                      | Connect hash routes and direct HTML entry URLs to React pages; set route-specific metadata and map query parameters to views.                                                                                   |
+| `web-demo/assets/runtime-core.js` and related `assets/*.js`                           | Supply the recovered browser-ready React/library runtime and compatibility exports. These are not an independently reconstructed, editable TypeScript source project.                                           |
+| `web-demo/assets/main.css`                                                            | Contains the distributed/generated base and utility styling used by the site, including font requests and much of the existing visual framework.                                                                |
+| `web-demo/styles/shared.css` and `styles/pages/*.css`                                 | Contain project-level design tokens, shared fallback/accessibility styles, and targeted page layouts, including dashboard, articles, legal pages, and the 404 page.                                             |
+| `web-demo/assets/logo.png`, icons, and `manifest.webmanifest`                         | Provide the website's branding, browser/favicon assets, and installable-app metadata.                                                                                                                           |
+| `Original/animal_shelter.py`                                                          | Implements the original MongoDB create/read/update/delete (CRUD) interface; not run by the static website.                                                                                                      |
+| `Original/ProjectTwoDashboard.ipynb`                                                  | Preserves the original Dash/Jupyter dashboard and related notebook work.                                                                                                                                        |
+| `Original/aac_shelter_outcomes.csv`                                                   | Preserves the supplied historical source data alongside the Python coursework.                                                                                                                                  |
+| `Original/requirements.txt` and `.env.example`                                        | Document the original Python dependencies and required MongoDB configuration names without exposing real secrets.                                                                                               |
+| `.github/workflows/deploy-pages.yml`                                                  | Runs source/static-site verification and the tests, publishes only the browser demo, and checks selected live GitHub Pages resources.                                                                           |
+| `tests/`                                                                              | Holds JavaScript and Python regression checks for screening, maps, CSV/data contracts, original CRUD behavior, and static resource integrity.                                                                   |
+| `LICENSE` and `THIRD_PARTY_NOTICES.md`                                                | Separate the terms for my original project contributions from third-party copyright/license notices, fonts, libraries, data, and inherited materials.                                                           |
 
 </details>
 
 <a id="file-and-folder-structure"></a>
+
 <details open>
 <summary><h3>File and Folder Structure 🌳</h3></summary>
 
@@ -364,16 +380,17 @@ The original folder also preserves a historical image asset. That asset is not p
 ---
 
 <a id="data-matching-and-rescue-programs"></a>
+
 <details open>
 <summary><h2>Data, Matching, and Rescue Programs 🐾</h2></summary>
 
 I use a **fixed historical extract** of Austin Animal Center outcomes. The supplied extract contains **10,000 animal records**, of which **5,589 are dog records**. Rescue screening operates on dogs and uses recorded breed, sex, and age, not behavioral testing or live shelter inventory.
 
-| Rescue Profile | Exact Recorded Criteria | Matches in This Extract |
-| --- | --- | ---: |
-| **Water Rescue** | Labrador Retriever Mix, Chesapeake Bay Retriever, or Newfoundland; **Intact Female**; **26–156 weeks**. | **17** |
-| **Mountain / Wilderness Rescue** | German Shepherd, Alaskan Malamute, Old English Sheepdog, Siberian Husky, or Rottweiler; **Intact Male**; **26–156 weeks**. | **5** |
-| **Disaster Rescue / Individual Tracking** | Doberman Pinscher, German Shepherd, Golden Retriever, Bloodhound, or Rottweiler; **Intact Male**; **20–300 weeks**. | **4** |
+| Rescue Profile                            | Exact Recorded Criteria                                                                                                    | Matches in This Extract |
+| ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ----------------------: |
+| **Water Rescue**                          | Labrador Retriever Mix, Chesapeake Bay Retriever, or Newfoundland; **Intact Female**; **26–156 weeks**.                    |                  **17** |
+| **Mountain / Wilderness Rescue**          | German Shepherd, Alaskan Malamute, Old English Sheepdog, Siberian Husky, or Rottweiler; **Intact Male**; **26–156 weeks**. |                   **5** |
+| **Disaster Rescue / Individual Tracking** | Doberman Pinscher, German Shepherd, Golden Retriever, Bloodhound, or Rottweiler; **Intact Male**; **20–300 weeks**.        |                   **4** |
 
 There are **24 unique matching dogs** but **26 program matches**, because two dogs meet criteria for more than one profile. The breed comparison trims outer whitespace but does not automatically equate `Mix` with `Mixed`, add synonyms, or infer genetic ancestry. The Dashboard can show a match score, but that score is an application screening aid, **not** a measure of actual rescue-training readiness.
 
@@ -384,6 +401,7 @@ The map shows **one selected animal's recorded coordinate at a time**. I retain 
 ---
 
 <a id="customization-guide"></a>
+
 <details open>
 <summary><h2>Customization Guide 🎨</h2></summary>
 
@@ -398,6 +416,7 @@ I avoid editing recovered vendor/runtime internals unless a verified compatibili
 ---
 
 <a id="accessibility-and-browser-compatibility"></a>
+
 <details open>
 <summary><h2>Accessibility and Browser Compatibility ♿</h2></summary>
 
@@ -408,6 +427,7 @@ I review responsive behavior at mobile, tablet, and desktop widths and preserve 
 </details>
 
 <a id="repository-relationship"></a>
+
 <details open>
 <summary><h2>Repository Relationship 🔗</h2></summary>
 
@@ -420,6 +440,7 @@ The application, case study, articles, legal pages, data, and documentation all 
 ---
 
 <a id="project-scope-and-limitations"></a>
+
 <details open>
 <summary><h2>Project Scope and Limitations 📌</h2></summary>
 
@@ -436,6 +457,7 @@ The application, case study, articles, legal pages, data, and documentation all 
 ---
 
 <a id="possible-future-enhancements"></a>
+
 <details open>
 <summary><h2>Possible Future Enhancements 💡</h2></summary>
 
@@ -450,6 +472,7 @@ The application, case study, articles, legal pages, data, and documentation all 
 ---
 
 <a id="contributing"></a>
+
 <details open>
 <summary><h2>Contributing 🤝</h2></summary>
 
@@ -458,6 +481,7 @@ I welcome bug reports, accessibility feedback, documentation corrections, and pr
 </details>
 
 <a id="reporting-issues"></a>
+
 <details open>
 <summary><h3>Reporting Issues 🐛</h3></summary>
 
@@ -466,6 +490,7 @@ When reporting an issue, please include the page URL, steps to reproduce, what y
 </details>
 
 <a id="requesting-additions"></a>
+
 <details open>
 <summary><h3>Requesting Additions 📝</h3></summary>
 
@@ -476,6 +501,7 @@ Feature requests should explain which Rescue Retriever workflow the improvement 
 ---
 
 <a id="license"></a>
+
 <details open>
 <summary><h2>License 📜</h2></summary>
 
@@ -488,6 +514,7 @@ Third-party libraries, fonts, the source dataset, inherited educational material
 ---
 
 <a id="important-links"></a>
+
 <details open>
 <summary><h2>Important Links 🔗</h2></summary>
 
@@ -503,6 +530,7 @@ Third-party libraries, fonts, the source dataset, inherited educational material
 ---
 
 <a id="attribution"></a>
+
 <details open>
 <summary><h2>Attribution ℹ️</h2></summary>
 
@@ -514,7 +542,7 @@ The demonstration uses a historical **Austin Animal Center outcomes** data extra
 
 <div align="center">
 
-***Made with ❤️ and a bit of 🪄.***
+**_Made with ❤️ and a bit of 🪄._**
 
 **© 2026 Alysha Pursley. All Rights Reserved.**
 

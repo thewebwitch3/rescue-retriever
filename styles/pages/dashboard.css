@@ -16,7 +16,6 @@
   min-height: 1.1rem;
 }
 
-
 /* The map uses online OpenStreetMap raster tiles with local data markers. */
 .rr-location-map {
   width: 100%;
@@ -26,20 +25,20 @@
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: .75rem;
-  margin-bottom: .75rem;
-  font-size: .875rem;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
   color: #344667;
 }
 .rr-location-map-toolbar button {
   border: 1px solid #b6c8db;
-  border-radius: .6rem;
-  padding: .5rem .8rem;
+  border-radius: 0.6rem;
+  padding: 0.5rem 0.8rem;
   color: #1a2f5e;
   font-weight: 600;
 }
 .rr-location-map-toolbar button:disabled {
-  opacity: .5;
+  opacity: 0.5;
   cursor: not-allowed;
 }
 .rr-location-map-viewport {
@@ -69,14 +68,18 @@
   color: #f47920;
   font-size: 16px;
   line-height: 1;
-  text-shadow: 0 0 2px white, 0 0 5px white;
+  text-shadow:
+    0 0 2px white,
+    0 0 5px white;
   pointer-events: none;
 }
 .rr-location-map-pin-selected {
   color: #087f8c;
   font-size: 30px;
   z-index: 3;
-  text-shadow: 0 0 2px white, 0 0 7px white;
+  text-shadow:
+    0 0 2px white,
+    0 0 7px white;
 }
 .rr-location-map-attribution {
   position: absolute;
@@ -90,10 +93,11 @@
 .rr-location-map-attribution a {
   text-decoration: underline;
 }
-.rr-coordinate-intro, .rr-coordinate-disclaimer {
-  margin-top: .7rem;
+.rr-coordinate-intro,
+.rr-coordinate-disclaimer {
+  margin-top: 0.7rem;
   color: #4a5b7a;
-  font-size: .85rem;
+  font-size: 0.85rem;
   line-height: 1.5;
 }
 
@@ -121,7 +125,7 @@
 /* Selected-animal map: one pin and readable animal details, with zoom controls. */
 .rr-location-map-zoom {
   display: flex;
-  gap: .35rem;
+  gap: 0.35rem;
 }
 .rr-location-map-zoom button {
   min-width: 2.5rem;
@@ -147,22 +151,22 @@
 .rr-location-map-popup {
   display: flex;
   flex-direction: column;
-  gap: .15rem;
+  gap: 0.15rem;
   min-width: 125px;
   max-width: 210px;
-  padding: .45rem .65rem;
-  margin-bottom: .25rem;
-  border-radius: .5rem;
+  padding: 0.45rem 0.65rem;
+  margin-bottom: 0.25rem;
+  border-radius: 0.5rem;
   border: 1px solid #d8e0ee;
   background: #fff;
   color: #1a2f5e;
   box-shadow: 0 2px 9px #10234433;
-  font-size: .75rem;
+  font-size: 0.75rem;
   text-align: center;
   overflow-wrap: anywhere;
 }
 .rr-location-map-popup strong {
-  font-size: .85rem;
+  font-size: 0.85rem;
 }
 
 /* Only narrow-screen hero typography may wrap; approved logo sizes stay intact. */
@@ -175,14 +179,19 @@
     line-height: 1.15;
     overflow-wrap: break-word;
   }
-  .rr-location-map-toolbar { align-items: flex-start; }
+  .rr-location-map-toolbar {
+    align-items: flex-start;
+  }
 }
 
 /* Increase pagination hit areas without replacing their existing icons. */
-.rr-dog-pagination button { min-width: 44px; min-height: 44px; }
+.rr-dog-pagination button {
+  min-width: 44px;
+  min-height: 44px;
+}
 
 /* Restore a high-contrast keyboard ring over the search utility's outline reset. */
 .rr-search-input:focus-visible {
-  outline: 3px solid #087F8C;
+  outline: 3px solid #087f8c;
   outline-offset: 2px;
 }

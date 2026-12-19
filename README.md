@@ -544,6 +544,6 @@ The demonstration uses a historical **Austin Animal Center outcomes** data extra
 
 **_Made with ❤️ and a bit of 🪄._**
 
-**© 2026 Alysha Pursley. All Rights Reserved.**
+**© 2026 Alysha Pursley (The Web Witch). All Rights Reserved.**
 
 </div>
